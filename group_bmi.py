@@ -3,7 +3,7 @@ import pandas as pd
 # Load the dataset (replace 'your_dataset.csv' with the actual file name)
 # Ensure the dataset has columns named 'BMI' and 'NObeyesdad'
 file = input("Enter the CSV filename: ")  
-data = pd.read_csv(file)
+data = pd.read_csv(f"data/{file}")
 
 # Group by 'NObeyesdad' and calculate the range of BMI values for each group
 bmi_ranges = data.groupby('NObeyesdad')['BMI'].agg(['min', 'max'])

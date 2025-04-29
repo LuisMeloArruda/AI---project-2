@@ -5,7 +5,7 @@ input_file = input("Enter the input CSV filename: ")  # Replace with the name of
 output_file = f"{input_file[:-4]}_bmi.csv"  # Replace with the desired output file name
 
 # Read the CSV into a DataFrame
-df = pd.read_csv(input_file)
+df = pd.read_csv(f"data/{input_file}")
 
 # Ensure the columns "weight" and "height" exist in the CSV
 if 'Weight' in df.columns and 'Height' in df.columns:

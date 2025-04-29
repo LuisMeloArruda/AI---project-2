@@ -5,7 +5,7 @@ output_txt = f'output_{input_csv[:-4]}.txt'
 
 # Read the CSV file
 try:
-    df = pd.read_csv(input_csv)
+    df = pd.read_csv(f"data/{input_csv}")
 except FileNotFoundError:
     print(f"Error: File '{input_csv}' not found.")
     exit()
