@@ -1,0 +1,54 @@
+Column: id
+  Range: 0 to 20757
+
+Column: Gender
+  Possible values: Male, Female
+
+Column: Age
+  Range: 14.0 to 61.0
+
+Column: Height
+  Range: 1.45 to 1.975663
+
+Column: Weight
+  Range: 39.0 to 165.057269
+
+Column: family_history_with_overweight
+  Possible values: yes, no
+
+Column: FAVC
+  Possible values: yes, no
+
+Column: FCVC
+  Range: 1.0 to 3.0
+
+Column: NCP
+  Range: 1.0 to 4.0
+
+Column: CAEC
+  Possible values: Sometimes, Frequently, no, Always
+
+Column: SMOKE
+  Possible values: no, yes
+
+Column: CH2O
+  Range: 1.0 to 3.0
+
+Column: SCC
+  Possible values: no, yes
+
+Column: FAF
+  Range: 0.0 to 3.0
+
+Column: TUE
+  Range: 0.0 to 2.0
+
+Column: CALC
+  Possible values: Sometimes, no, Frequently
+
+Column: MTRANS
+  Possible values: Public_Transportation, Automobile, Walking, Motorbike, Bike
+
+Column: NObeyesdad
+  Possible values: Overweight_Level_II, Normal_Weight, Insufficient_Weight, Obesity_Type_III, Obesity_Type_II, Overweight_Level_I, Obesity_Type_I
+
