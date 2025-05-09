@@ -19,3 +19,8 @@
    ```bash
    pip install -r requirements.txt
    ```
+
+#### Note: Do the following command to save your computers's libraries in requirements.txt 
+```bash
+pip freeze > requirements.txt 
+```
